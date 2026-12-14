@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 182
-- shipping: maintenance and dependency updates (2026-12-14 09:23)
+## Sprint 183
+- shipping: maintenance and dependency updates (2026-12-14 13:23)
